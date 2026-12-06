@@ -42,7 +42,7 @@
     - name: Run Forgejo container
       community.docker.docker_container:
         name: forgejo
-        image: codeberg.org/forgejo/forgejo:16
+        image: codeberg.org/forgejo/forgejo:17
         state: started
         pull: always
         restart_policy: unless-stopped
